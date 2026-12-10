@@ -19,7 +19,9 @@ Prefer Terminal? Steps 3–4 can be replaced with:
 xattr -dr com.apple.quarantine /Applications/HexShot.app
 ```
 
-SHA-256 of the DMG: `83361cb2ad78cb9b5afa4c22ec8f54b0240294d757d63d785e5ba56c7d6b2fc7`
+SHA-256 of the DMG: `90ee84181e8d98926a57f5d454ae281650355cadf5f52ac8780bee7b0367aac3`
+
+Updates are signed with the same identity, so the permissions you granted stay in place after updating.
 
 ## Features
 - Region and full-screen capture (shortcuts assignable in Settings)
@@ -58,7 +60,9 @@ macOS için yerel, internete hiçbir şey göndermeyen **ekran görüntüsü ve 
 
 Terminal kullanıyorsanız 3–4. adımların yerine: `xattr -dr com.apple.quarantine /Applications/HexShot.app`
 
-DMG SHA-256: `83361cb2ad78cb9b5afa4c22ec8f54b0240294d757d63d785e5ba56c7d6b2fc7`
+DMG SHA-256: `90ee84181e8d98926a57f5d454ae281650355cadf5f52ac8780bee7b0367aac3`
+
+Güncellemeler aynı imzayla yayınlanır: verdiğiniz izinler güncellemeden sonra da korunur.
 
 **Özellikler**
 - Alan seçme ve tam ekran yakalama (kısayollar ayarlardan atanır)
