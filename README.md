@@ -1,6 +1,10 @@
-# HexShot
+<p align="center"><img src="docs/icon.png" width="128" height="128" alt="HexShot icon"></p>
 
-A local **screenshot and annotation** tool for macOS that never sends anything to the internet. Select an area, draw on it, then copy it to the clipboard or save it.
+<h1 align="center">HexShot</h1>
+
+<p align="center">A local <b>screenshot and annotation</b> tool for macOS that never sends anything to the internet. Select an area, draw on it, then copy it to the clipboard or save it.</p>
+
+<p align="center"><a href="https://github.com/Huseyinkayaw/HexShot/raw/main/release/HexShot.dmg"><b>⬇ Download HexShot.dmg</b></a> &nbsp;·&nbsp; macOS 14+ &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Free &amp; open source &nbsp;·&nbsp; <a href="#türkçe">Türkçe</a></p>
 
 ![HexShot](docs/screenshot.png)
 
@@ -40,21 +44,26 @@ Requirements: macOS 14+, Apple Silicon, Xcode Command Line Tools.
 
 ```bash
 ./build.sh               # build and install to /Applications
-./build.sh --no-install  # build only (build/)
+./build.sh --no-install  # build only
+./release.sh             # build, verify the signature, create release/HexShot.dmg
 ```
-Requires **Screen Recording** permission on first use.
+
+## More Hex apps
+[HexDock](https://github.com/Huseyinkayaw/HexDock) · [HexNote](https://github.com/Huseyinkayaw/HexNote) · [HexClipboard](https://github.com/Huseyinkayaw/HexClipboard) · [HexCam](https://github.com/Huseyinkayaw/HexCam)
 
 ---
 
 ## Türkçe
 
-macOS için yerel, internete hiçbir şey göndermeyen **ekran görüntüsü ve işaretleme** aracı. Alan seçin, üzerine çizin, panoya kopyalayın ya da kaydedin.
+<p align="center">macOS için yerel, internete hiçbir şey göndermeyen <b>ekran görüntüsü ve işaretleme</b> aracı. Alan seçin, üzerine çizin, panoya kopyalayın ya da kaydedin.</p>
+
+<p align="center"><a href="https://github.com/Huseyinkayaw/HexShot/raw/main/release/HexShot.dmg"><b>⬇ HexShot.dmg dosyasını indirin</b></a> &nbsp;·&nbsp; macOS 14+ &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Ücretsiz ve açık kaynak</p>
 
 **Kurulum ve ilk açılış** (macOS 14+, Apple Silicon / M1 ve üstü)
 
 1. **[⬇ HexShot.dmg dosyasını indirin](https://github.com/Huseyinkayaw/HexShot/raw/main/release/HexShot.dmg)**
-2. DMG'yi açın ve **HexShot**'i **Uygulamalar** klasörüne sürükleyin.
-3. HexShot'i açın. Uygulama ücretsiz olduğu ve Apple tarafından onaylanmadığı için macOS *"HexShot" Açılmadı — Apple … doğrulayamadı* uyarısı gösterir. **Bitti**'ye basın.
+2. DMG'yi açın ve **HexShot**'u **Uygulamalar** klasörüne sürükleyin.
+3. HexShot'u açın. Uygulama ücretsiz olduğu ve Apple tarafından onaylanmadığı için macOS *"HexShot" Açılmadı — Apple … doğrulayamadı* uyarısı gösterir. **Bitti**'ye basın.
 4. **Sistem Ayarları → Gizlilik ve Güvenlik**'i açın, aşağı inip *"HexShot" engellendi* satırındaki **Yine de Aç**'a tıklayın ve Mac şifrenizi girin. Bu yalnızca bir kez yapılır.
 5. İstendiğinde Sistem Ayarları → Gizlilik ve Güvenlik'ten **Ekran Kaydı** izni verin.
 
@@ -76,4 +85,6 @@ Güncellemeler aynı imzayla yayınlanır: verdiğiniz izinler güncellemeden so
 - Görüntü yalnızca panoya veya seçtiğiniz dosyaya gider.
 - Bulanıklaştırma alttaki pikselleri kalıcı olarak yok eder (geri döndürülemez).
 
-**Kaynaktan derleme:** macOS 14+, Apple Silicon ve Xcode Command Line Tools gerekir. `./build.sh` derler ve `/Applications`'a kurar; `--no-install` yalnızca derler. İlk kullanımda **Ekran Kaydı** izni gerekir.
+**Kaynaktan derleme:** macOS 14+, Apple Silicon ve Xcode Command Line Tools gerekir. `./build.sh` derler ve `/Applications`'a kurar; `./build.sh --no-install` yalnızca derler; `./release.sh` imzayı doğrular ve `release/HexShot.dmg` kurulum dosyasını üretir.
+
+**Diğer Hex uygulamaları:** [HexDock](https://github.com/Huseyinkayaw/HexDock) · [HexNote](https://github.com/Huseyinkayaw/HexNote) · [HexClipboard](https://github.com/Huseyinkayaw/HexClipboard) · [HexCam](https://github.com/Huseyinkayaw/HexCam)
