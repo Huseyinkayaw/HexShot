@@ -34,6 +34,13 @@ Updates are signed with the same identity, so the permissions you granted stay i
 - Copy with `⌘C` / `Enter` / double-click, save with `⌘S`
 - Lives in the menu bar, optional launch at login
 
+## Lightweight
+- Memory: about 15 MB in the background.
+- While capturing it holds a full-resolution image of each screen (about 100 MB on two screens) and releases it when you finish.
+- CPU while idle: 0% — it waits for the keyboard shortcut. Writes to disk only when you save.
+
+Measured on an Apple Silicon Mac with macOS’s own per-process counters (the “Memory” column in Activity Monitor).
+
 ## Privacy & security
 - Makes no network connections.
 - Screenshots go only to the clipboard or to a file you choose; nothing is written anywhere else.
@@ -79,6 +86,13 @@ Güncellemeler aynı imzayla yayınlanır: verdiğiniz izinler güncellemeden so
 - Tek tuşla araç seçimi (`V P L A R E M T B` …), renkler, kalınlıklar, geri alma
 - `⌘C` / `Enter` / çift tık ile panoya kopyala, `⌘S` ile kaydet
 - Menü çubuğunda çalışır, girişte başlatılabilir
+
+**Hafiflik**
+- Bellek: arka planda yaklaşık 15 MB.
+- Çekim sırasında her ekranın tam çözünürlüklü görüntüsünü tutar (iki ekranda yaklaşık 100 MB); bitirince bırakır.
+- Boştayken işlemci: %0 — klavye kısayolunu bekler. Diske yalnızca kaydettiğinizde yazar.
+
+Apple Silicon bir Mac'te macOS'un işlem başına sayaçlarıyla ölçülmüştür (Etkinlik Monitörü'ndeki “Bellek” sütunu).
 
 **Gizlilik ve güvenlik**
 - İnternete bağlanmaz.
