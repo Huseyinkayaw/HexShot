@@ -23,7 +23,7 @@ Prefer Terminal? Steps 3–4 can be replaced with:
 xattr -dr com.apple.quarantine /Applications/HexShot.app
 ```
 
-SHA-256 of the DMG: `90ee84181e8d98926a57f5d454ae281650355cadf5f52ac8780bee7b0367aac3`
+SHA-256 of the DMG: `e7aaeafd53237600bb1742dde77af56d90c4a73e6d39e7987ec432085f705412`
 
 Updates are signed with the same identity, so the permissions you granted stay in place after updating.
 
@@ -76,7 +76,7 @@ Requirements: macOS 14+, Apple Silicon, Xcode Command Line Tools.
 
 Terminal kullanıyorsanız 3–4. adımların yerine: `xattr -dr com.apple.quarantine /Applications/HexShot.app`
 
-DMG SHA-256: `90ee84181e8d98926a57f5d454ae281650355cadf5f52ac8780bee7b0367aac3`
+DMG SHA-256: `e7aaeafd53237600bb1742dde77af56d90c4a73e6d39e7987ec432085f705412`
 
 Güncellemeler aynı imzayla yayınlanır: verdiğiniz izinler güncellemeden sonra da korunur.
 
