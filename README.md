@@ -56,7 +56,7 @@ Requirements: macOS 14+, Apple Silicon, Xcode Command Line Tools.
 ```
 
 ## More Hex apps
-[HexDock](https://github.com/Huseyinkayaw/HexDock) · [HexNote](https://github.com/Huseyinkayaw/HexNote) · [HexClipboard](https://github.com/Huseyinkayaw/HexClipboard) · [HexCam](https://github.com/Huseyinkayaw/HexCam)
+[HexDock](https://github.com/Huseyinkayaw/HexDock) · [HexNote](https://github.com/Huseyinkayaw/HexNote) · [HexClipboard](https://github.com/Huseyinkayaw/HexClipboard) · [HexCam](https://github.com/Huseyinkayaw/HexCam) · [HexFont](https://github.com/Huseyinkayaw/HexFont)
 
 ---
 
@@ -101,4 +101,4 @@ Apple Silicon bir Mac'te macOS'un işlem başına sayaçlarıyla ölçülmüşt�
 
 **Kaynaktan derleme:** macOS 14+, Apple Silicon ve Xcode Command Line Tools gerekir. `./build.sh` derler ve `/Applications`'a kurar; `./build.sh --no-install` yalnızca derler; `./release.sh` imzayı doğrular ve `release/HexShot.dmg` kurulum dosyasını üretir.
 
-**Diğer Hex uygulamaları:** [HexDock](https://github.com/Huseyinkayaw/HexDock) · [HexNote](https://github.com/Huseyinkayaw/HexNote) · [HexClipboard](https://github.com/Huseyinkayaw/HexClipboard) · [HexCam](https://github.com/Huseyinkayaw/HexCam)
+**Diğer Hex uygulamaları:** [HexDock](https://github.com/Huseyinkayaw/HexDock) · [HexNote](https://github.com/Huseyinkayaw/HexNote) · [HexClipboard](https://github.com/Huseyinkayaw/HexClipboard) · [HexCam](https://github.com/Huseyinkayaw/HexCam) · [HexFont](https://github.com/Huseyinkayaw/HexFont)
